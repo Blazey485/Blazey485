@@ -6,7 +6,7 @@
 
 <div align="center">
   
-- 🔭 I’m currently working on **nothing**
+- 🔭 I’m currently working on **Help Desk / Ticketing System**
 
 - 🌱 I’m currently learning **React** and **JavaScript**
 
