@@ -6,7 +6,7 @@
 
 <div align="center">
   
-- 🔭 I’m currently working on **Help Desk / Ticketing System**
+- 🔭 I’m currently working on [**Help Desk / Ticketing System**](https://github.com/Blazey485/HelpDesk-System)
 
 - 🌱 I’m currently learning **React** and **JavaScript**
 
